@@ -42,7 +42,7 @@ export default function App() {
             onClick={() => setActiveMenu('chat')}
           >
             <MessageSquare className="w-4 h-4" />
-            Chat
+            Chat với AI
           </div>
         </aside>
 
